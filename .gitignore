@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.verifyc
+*.part
+*.symlink
+*.tmp
+
+# 打包产物
+# 注意：build/ 里同时有 PyInstaller 中间产物和**手写的打包脚本**，
+# 不能整体忽略 —— 否则 build_windows.ps1 / build_linux.sh 不会进仓库。
+# 中间产物永远落在 build/<appname>/ 子目录里，而脚本是 build/ 下的文件，
+# 所以只忽略子目录（build/*/）即可 —— 即使以后应用再改名，
+# 遗留的旧产物子目录也不会被误提交。
+build/*/
+dist/
+*.spec.bak
+# 发布目录（make_release.py 生成的 version.json + 安装包）
+release/
+
+# 运行时生成
+logs/
+*.corrupt-*
+data.db
+data.db-wal
+data.db-shm
+# 历史遗留的独立数据库（启动时会自动合并进 data.db）
+analysis_cache.db
+analysis_cache.db-wal
+dedup_fingerprints.db
+dedup_fingerprints.db-wal
+date_files.json
+unparsed_files.json
+processing_stats.json
+分析报告_*.txt
+extraction_*.txt
+
+# ⚠️ 用户配置：**绝对不要提交**
+# 这两个文件里存着本机的绝对路径（source_dir / output_dir / 自定义目录），
+# 推到公开仓库等于泄露自己的目录结构。程序首次运行会自动生成默认值，
+# 所以别人克隆后不需要它们也能直接跑。
+config.json
+patterns.json
+config.json.corrupt-*
+patterns.json.corrupt-*
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

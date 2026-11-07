@@ -1,0 +1,22 @@
+{
+  "version": "1.001",
+  "notes": "1.001：修复 MP4 元数据写入、新增清理空文件夹；程序更名为 PicSense",
+  "published_at": "2026-11-07",
+  "artifacts": {
+    "windows-x64": {
+      "url": "",
+      "sha256": "",
+      "size_bytes": 0
+    },
+    "linux-x64": {
+      "url": "",
+      "sha256": "",
+      "size_bytes": 0
+    },
+    "macos-arm64": {
+      "url": "",
+      "sha256": "",
+      "size_bytes": 0
+    }
+  }
+}

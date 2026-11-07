@@ -1,0 +1,14 @@
+# PicSense —— 开发/打包依赖
+#
+# 安装：
+#   python -m pip install -r requirements.txt -r requirements-dev.txt
+#
+# 运行时依赖见 requirements.txt
+
+-r requirements.txt
+
+# 打包
+pyinstaller>=6.0
+
+# 静态检查与测试（本项目自带 tests/ 与 tools/verify.py）
+pyflakes>=3.0
