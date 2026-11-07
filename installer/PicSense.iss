@@ -47,8 +47,13 @@ AppPublisher={#MyAppPublisher}
 AppPublisherURL={#MyAppURL}
 AppSupportURL={#MyAppURL}
 AppUpdatesURL={#MyAppURL}
-; 固定目录，不带版本号
-DefaultDirName={autopf}\{#MyAppName}
+; 固定目录，不带版本号。
+; ⚠️ 不能再用 {autopf}（=C:\Program Files，只读）：程序把 config.json / patterns.json /
+;    data.db 写在安装目录，普通用户（非管理员）点“保存配置”会往只读目录写盘，
+;    主线程卡死、界面白屏无响应，只有“以管理员身份运行”才正常。
+;    改用 {commonappdata}（=C:\ProgramData\PicSense）：机器级、所有用户可见，
+;    且标准用户对其内自己创建的文件有读写权限 → 保存配置不再卡死。
+DefaultDirName={commonappdata}\{#MyAppName}
 DefaultGroupName={#MyAppName}
 DisableProgramGroupPage=yes
 ; 升级时沿用上次装的目录
