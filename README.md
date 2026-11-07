@@ -1,5 +1,7 @@
 # PicSense — 媒体文件整理器 / Media File Organizer
 
+[![GitHub release](https://img.shields.io/github/v/release/justinhugh2911/PicSense?label=Release)](https://github.com/justinhugh2911/PicSense/releases/latest)
+
 基于 **PySide6** 的桌面工具：扫描图片/视频，从 EXIF、视频元数据或文件名中识别拍摄日期，
 按 `年/月/日` 归档，并把无法识别日期的文件集中处理。
 
@@ -12,8 +14,23 @@ video metadata or the filename, then organizes files into `Year/Month/Day` folde
 
 ---
 
+## 下载 / Download
+
+| 渠道 | 链接 | 说明 |
+|---|---|---|
+| 最新安装包（Windows） | [PicSense_Setup_1.001.exe](https://github.com/justinhugh2911/PicSense/releases/download/v1.001/PicSense_Setup_1.001.exe) | GitHub Release 直链；发新版时替换版本号 |
+| 最新发布页（推荐） | [releases/latest](https://github.com/justinhugh2911/PicSense/releases/latest) | 稳定链接，永远跳到最新版，README 无需随版本改 |
+| 全部历史版本 | [Releases 列表](https://github.com/justinhugh2911/PicSense/releases) | 各版本更新说明与安装包 |
+| 程序内自动更新 | 无需链接 | 客户端读 `version.json`（默认 `http://justinhugh.cn:9999/`），见[在线更新](#在线更新--online-update) |
+
+> 直链格式固定为 `.../releases/download/<tag>/<安装包文件名>`。只要发版时 tag 用 `v<版本号>`、
+> 安装包命名为 `PicSense_Setup_<版本号>.exe`，上表第一行只需替换版本号。
+
+---
+
 ## 目录 / Table of contents
 
+- [下载](#下载--download)
 - [功能](#功能--features)
 - [快速开始](#快速开始--quick-start)
 - [分析缓存](#分析缓存--analysis-cache)
