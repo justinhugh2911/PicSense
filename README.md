@@ -18,7 +18,7 @@ video metadata or the filename, then organizes files into `Year/Month/Day` folde
 
 | 渠道 | 链接 | 说明 |
 |---|---|---|
-| 最新安装包（Windows） | [PicSense_Setup_1.001.exe](https://github.com/justinhugh2911/PicSense/releases/download/v1.001/PicSense_Setup_1.001.exe) | GitHub Release 直链；发新版时替换版本号 |
+| 最新安装包（Windows） | [PicSense_Setup_1.001.exe](https://github.com/justinhugh2911/PicSense/releases/tag/release) | GitHub Release 直链；发新版时替换版本号 |
 | 最新发布页（推荐） | [releases/latest](https://github.com/justinhugh2911/PicSense/releases/latest) | 稳定链接，永远跳到最新版，README 无需随版本改 |
 | 全部历史版本 | [Releases 列表](https://github.com/justinhugh2911/PicSense/releases) | 各版本更新说明与安装包 |
 | 程序内自动更新 | 无需链接 | 客户端读 `version.json`（默认 `http://justinhugh.cn:9999/`），见[在线更新](#在线更新--online-update) |
